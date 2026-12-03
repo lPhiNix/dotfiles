@@ -102,6 +102,8 @@ while IFS= read -r -d '' rel; do
 done < <(git -C "$repo" ls-files -z -- .config)
 
 link "$repo/.config/caelestia" "$HOME/.config/caelestia"
+link "$repo/.config/obs-studio/basic/profiles/desktop" \
+  "$HOME/.config/obs-studio/basic/profiles/desktop"
 link "$repo/.config/obs-studio/basic/profiles/phone-vertical" \
   "$HOME/.config/obs-studio/basic/profiles/phone-vertical"
 link "$repo/.config/obs-studio/basic/scenes" \

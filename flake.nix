@@ -53,6 +53,8 @@
         "caelestia".source =
           config.lib.file.mkOutOfStoreSymlink "${live}/.config/caelestia";
 
+        "obs-studio/basic/profiles/desktop".source =
+          config.lib.file.mkOutOfStoreSymlink "${live}/.config/obs-studio/basic/profiles/desktop";
         "obs-studio/basic/profiles/phone-vertical".source =
           config.lib.file.mkOutOfStoreSymlink "${live}/.config/obs-studio/basic/profiles/phone-vertical";
         "obs-studio/basic/scenes".source =
