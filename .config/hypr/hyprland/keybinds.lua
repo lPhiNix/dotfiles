@@ -112,7 +112,7 @@ create_bind("CTRL + ALT + TAB", hl.dsp.group.next(), repeating)
 create_bind("CTRL + SHIFT + ALT + TAB", hl.dsp.group.prev(), repeating)
 create_bind("SUPER + Comma", hl.dsp.group.toggle())
 create_bind("SUPER + U", hl.dsp.window.move({ out_of_group = true }))
-create_bind("SUPER + SHIFT + Comma", hl.dsp.group.lock_active())
+create_bind("SUPER + SHIFT + Comma", hl.dsp.group.lock())
 
 -- Window actions
 for _, dir in ipairs({ "left", "right", "up", "down" }) do
